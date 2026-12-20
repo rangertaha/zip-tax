@@ -52,3 +52,15 @@ coverage.xml
 # Sphinx documentation
 docs/_build/
 
+
+# docs build
+cov.json
+
+# plans and local notes
+plans/
+.claude/plans/
+PLAN.md
+*.plan.md
+docs/superpowers/
+
+.venv*/

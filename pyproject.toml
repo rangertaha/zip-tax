@@ -1,0 +1,80 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "zip-tax"
+dynamic = ["version"]
+description = "Client library for the Zip-Tax.com sales tax API"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Rangertaha" }]
+requires-python = ">=3.11"
+dependencies = ["requests>=2.32"]
+keywords = ["sales-tax", "zip-tax", "tax", "api-client"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Office/Business :: Financial",
+    "Typing :: Typed",
+]
+
+[project.optional-dependencies]
+docs = ["sphinx>=8", "furo>=2024.8", "myst-parser>=4"]
+
+[project.urls]
+Homepage = "https://github.com/rangertaha/zip-tax"
+Documentation = "https://rangertaha.github.io/zip-tax/"
+Changelog = "https://github.com/rangertaha/zip-tax/blob/master/CHANGELOG.md"
+Issues = "https://github.com/rangertaha/zip-tax/issues"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-cov>=6",
+    "ruff>=0.8",
+    "mypy>=1.13",
+    "types-requests",
+    "pip-audit>=2.7",
+    "build>=1.2",
+    "twine>=6",
+    "validate-pyproject[all]>=0.23",
+]
+
+[tool.uv]
+cache-keys = [{ file = "pyproject.toml" }, { file = "ziptax/__init__.py" }]
+
+[tool.hatch.version]
+path = "ziptax/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ziptax"]
+
+[tool.hatch.build.targets.sdist]
+include = ["ziptax", "tests", "CHANGELOG.md"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.mypy]
+strict = true
+files = ["ziptax", "tests"]
+
+[tool.pytest.ini_options]
+addopts = "--cov=ziptax --cov-report=term-missing --cov-fail-under=80"
+filterwarnings = ["error"]
+
+[tool.coverage.run]
+branch = true

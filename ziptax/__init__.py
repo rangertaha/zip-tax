@@ -1,1 +1,54 @@
-__author__ = 'tom'
+"""Client library for the Zip-Tax.com sales tax API."""
+
+from ziptax.client import (
+    API_URL,
+    DEFAULT_TIMEOUT,
+    DEFAULT_VERSION,
+    ERRORS,
+    RESPONSE_CODES,
+    AddressIncomplete,
+    ApiError,
+    FeatureNotEnabled,
+    InternationalNotEnabled,
+    InvalidCity,
+    InvalidFormat,
+    InvalidHistorical,
+    InvalidKey,
+    InvalidPostalcode,
+    InvalidState,
+    NoResult,
+    ProductRulesNotEnabled,
+    RequestLimitMet,
+    ZipTax,
+    ZipTaxError,
+    ZipTaxInfo,
+    ZipTaxResponseError,
+)
+
+__version__ = "0.1.0"
+
+__all__ = [
+    "API_URL",
+    "DEFAULT_TIMEOUT",
+    "DEFAULT_VERSION",
+    "ERRORS",
+    "RESPONSE_CODES",
+    "AddressIncomplete",
+    "ApiError",
+    "FeatureNotEnabled",
+    "InternationalNotEnabled",
+    "InvalidCity",
+    "InvalidFormat",
+    "InvalidHistorical",
+    "InvalidKey",
+    "InvalidPostalcode",
+    "InvalidState",
+    "NoResult",
+    "ProductRulesNotEnabled",
+    "RequestLimitMet",
+    "ZipTax",
+    "ZipTaxError",
+    "ZipTaxInfo",
+    "ZipTaxResponseError",
+    "__version__",
+]
