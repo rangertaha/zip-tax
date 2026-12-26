@@ -38,6 +38,6 @@
 
 - Initial release.
 
-[Unreleased]: https://github.com/rangertaha/zip-tax/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/rangertaha/zip-tax/releases/tag/v0.1.0
+[Unreleased]: https://github.com/rangertaha/zip-tax/commits/HEAD
+[0.1.0]: https://github.com/rangertaha/zip-tax/commits/HEAD
 [0.0.1]: https://pypi.org/project/zip-tax/0.0.1/
